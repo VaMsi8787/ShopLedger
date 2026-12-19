@@ -186,6 +186,10 @@ Created the public repository https://github.com/VaMsi8787/MMC8787 (private=fals
 
 Successfully pushed main to origin and verified remote refs/heads/main matched local commit 92cd6bd. The working tree was clean and no node_modules files were tracked. Repository: https://github.com/VaMsi8787/MMC8787, public. This completion entry is included in a final documentation commit and pushed with the project.
 
+## 2026-12-19 — Rename GitHub repository to ShopLedger
+
+The user requested replacing the repository name MMC8787 with ShopLedger. Renamed the existing GitHub repository through the API, preserving its public visibility, commits and main branch. Updated local origin to https://github.com/VaMsi8787/ShopLedger.git. The current canonical repository URL is https://github.com/VaMsi8787/ShopLedger; earlier MMC8787 links in this log describe historical operations. No application code or data changed.
+
 ## Future entry template
 
 - Date/task and request:
