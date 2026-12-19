@@ -172,6 +172,10 @@ Initialized local Git on branch main. Existing .gitignore excludes node_modules;
 
 Used plugin-management discovery to check GitHub capabilities; the available plugin was not connected and its listed tools do not include repository creation. Started Git Credential Manager device login, which requires the user's GitHub authorization. Remote repository creation and push are pending authentication; do not report the project as published until GitHub confirms them. Record the repository URL and pushed commit after completion.
 
+### Local commit and authentication blocker
+
+Created initial commit `369b802` on main with 28 project files; node_modules and temporary logs are excluded. No remote repository has been created and nothing has been pushed. GitHub API connectivity succeeds (HTTP 200), but no authenticated credential is available. Device login attempts did not emit an authorization code in this agent session and were stopped. The user needs to complete Git Credential Manager login from their interactive terminal (`git credential-manager github login --device`), then the agent can authenticate to GitHub, create public MMC8787, add the confirmed remote, and push. Do not request a password/token in chat.
+
 ## Future entry template
 
 - Date/task and request:
